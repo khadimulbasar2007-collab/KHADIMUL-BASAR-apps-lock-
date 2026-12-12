@@ -1,0 +1,1 @@
+# KHADIMUL-BASAR-apps-lock-
